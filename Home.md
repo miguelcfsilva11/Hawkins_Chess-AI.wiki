@@ -1,1 +1,1 @@
-Welcome to the Hawkins_Chess-AI wiki!
+Welcome to the Hawkins wiki!
